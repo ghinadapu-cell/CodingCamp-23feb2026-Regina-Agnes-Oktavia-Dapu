@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+  <title>Pesan Kopi by Regina</title>
+
+  <!-- CSS External -->
+  <link rel="stylesheet" href="./css/style.css">
+
+ </head>
+
+ <body>
+
+  <!-- Header Content -->
+  <header>
+    <table width="100%">
+      <tr>
+
+          <!-- Logo -->
+          <td>
+            <img src="./image/logo-icon.png" alt="Logo - Pesan Kopi oleh Regina" width="120">
+          </td>
+
+          <!-- Navigation -->
+          <td align="right">
+            <nav>
+              <a href="#beranda"><button>Beranda</button></a>
+              <a href="#menu"><button>Menu</button></a>
+              <a href="#pesan"><button>Pesan</button></a>
+              <a href="https://instagram.com/hyxxc_in" target="_blank"><button>Ghina</button></a>
+            </nav>
+          </td>
+      </tr>
+    </table>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Banner Iklan -->
+    <section class="banner">
+      <h1 id="beranda" class="banner-title">
+      ☕ Hai kamu, pekerja mageran! 🍜
+      </h1>
+
+      <h2 class="banner-subtitle">
+      Mager turun ke kantin? Jangan repot, pesan saja ✨
+      </h2>
+
+      <figure class="banner-image">
+        <img src="./image/banner.jpg" alt="Banner Promosi">
+          <figcaption>
+            <i>Gambar ini digenerate oleh Gemini untuk keperluan latihan.</i>
+          </figcaption>
+      </figure>
+    </section>
+
+    <!-- Pilihan Menu -->
+    <section>
+      <h2 id="menu" align="center">𓆩♡𓆪 Menu Andalan 𓆩♡𓆪</h2>
+      <br>
+      
+      <!-- Andalan Makanan -->
+      <table width="100%" align="center">
+      <tr align="center">
+        <td><img src="./image/nasi-padang.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Nasi Padang</b></p></td>
+        <td><img src="./image/nasi-lele.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Nasi Lele</b></p></td>
+        <td><img src="./image/mie-goreng.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Mie Goreng</b></p></td>
+        <td><img src="./image/mie-rebus.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Mie Rebus</b></p></td>
+        <td><img src="./image/martabak-manis.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Martabak Manis</b></p></td>
+      </tr>
+      </table>
+
+    <br><br>
+
+      <!-- Andalan Minuman -->
+      <table width="100%" align="center">
+      <tr align="center">
+        <td><img src="./image/kopi-americano.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Americano</b></p></td>
+        <td><img src="./image/kopi-cappucino.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Cappucino</b></p></td>
+        <td><img src="./image/kopi-kopsus.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Kopi Susu</b></p></td>
+        <td><img src="./image/teh-tarik.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Teh Tarik</b></p></td>
+        <td><img src="./image/jus-buah.png" width="150" height="150" style="border-radius:50%;">
+          <p><b>Jus Buah</b></p></td>
+      </tr>
+      </table>
+    </section>
+
+    <!-- Form Pemesanan -->
+    <section>
+      <h2 id="pesan" align="center">༺ Pesanin Aja! ༻</h2>
+       
+        <table width="100%">
+        <tr>
+
+        <td width="60%" valign="top">
+
+        <form id="orderForm">
+        
+        <!-- Nama -->
+        <strong>Nama :</strong><br/>
+        <input type="text" placeholder="Nama" style="width:80%;"><br><br>
+        
+        <!-- Makanan -->
+        <strong>Makanan :</strong><br/>
+
+          <!-- Nasi Goreng -->
+          <span class="menu-row">
+          <input type="checkbox" id="nasgor-toggle">Nasi Goreng ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Additional :
+          <select>
+            <option value="additional-order">None</option>
+            <option value="additional-order">Telur</option>
+            <option value="additional-order">Sosis</option>
+            <option value="additional-order">Bakso</option>
+            <option value="additional-order">Ati-Ampela</option>
+          </select>
+          </span>
+          <br/>
+
+          <!-- Nasi Lele -->
+          <span class="menu-row">
+          <input type="checkbox" id="lele-toggle">Nasi Rames ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Additional :
+          <select>
+            <option value="additional-order">None</option>
+            <option value="additional-order">Telur</option>
+            <option value="additional-order">Sosis</option>
+            <option value="additional-order">Bakso</option>
+            <option value="additional-order">Ati-Ampela</option>
+          </select>
+          </span>
+          <br/>
+
+          <!-- Mie Goreng -->
+          <span class="menu-row">
+          <input type="checkbox" id="migor-toggle">Mie Goreng ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Additional :
+          <select>
+            <option value="additional-order">None</option>
+            <option value="additional-order">Telur</option>
+            <option value="additional-order">Sosis</option>
+            <option value="additional-order">Bakso</option>
+            <option value="additional-order">Ati-Ampela</option>
+          </select>
+          </span>
+          <br/>
+
+          <!-- Mie Rebus -->
+          <span class="menu-row">
+          <input type="checkbox" id="mibus-toggle">Mie Goreng ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Additional :
+          <select>
+            <option value="additional-order">None</option>
+            <option value="additional-order">Telur</option>
+            <option value="additional-order">Sosis</option>
+            <option value="additional-order">Bakso</option>
+            <option value="additional-order">Ati-Ampela</option>
+          </select>
+          </span>
+          <br/>
+
+          <!-- Martabak Manis -->
+          <span class="menu-row">
+          <input type="checkbox" id="martabak-manis-toggle">Martabak ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Additional :
+          <select>
+            <option value="additional-order">None</option>
+            <option value="additional-order">Keju</option>
+            <option value="additional-order">Meses</option>
+            <option value="additional-order">Nutella</option>
+            <option value="additional-order">Susu</option>
+          </select>
+          </span>
+          <br/><br/>
+
+        <!-- Minuman -->
+        <strong>Minuman :</strong><br/>
+
+          <!-- Americano -->
+          <span class="menu-row">
+          <input type="checkbox" id="americano-toggle">Americano ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Small</option>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Ice & Sugar :
+          <select>
+            <option value="ice-order">No Ice</option>
+            <option value="ice-order">Less Ice</option>
+            <option value="ice-order">More Ice</option>
+            <option value="ice-order">No Sugar</option>
+            <option value="ice-order">Less Sugar</option>
+            <option value="ice-order">More Sugar</option>
+          </select>
+          Type :
+          <select>
+            <option value="type-order">Hot</option>
+            <option value="type-order">Ice</option>
+          </select>
+          </span>
+          <br/>
+
+          <!-- Cappucino -->
+          <span class="menu-row">
+          <input type="checkbox" id="cappucino-toggle">Cappucino ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Small</option>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Ice & Sugar :
+          <select>
+            <option value="ice-order">No Ice</option>
+            <option value="ice-order">Less Ice</option>
+            <option value="ice-order">More Ice</option>
+            <option value="ice-order">No Sugar</option>
+            <option value="ice-order">Less Sugar</option>
+            <option value="ice-order">More Sugar</option>
+          </select>
+          Type :
+          <select>
+            <option value="type-order">Hot</option>
+            <option value="type-order">Ice</option>
+          </select>
+          </span>
+          <br/>
+
+          <!-- Kopi Susu -->
+          <span class="menu-row">
+          <input type="checkbox" id="kopsus-toggle">Kopi Susu ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Small</option>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Ice & Sugar :
+          <select>
+            <option value="ice-order">No Ice</option>
+            <option value="ice-order">Less Ice</option>
+            <option value="ice-order">More Ice</option>
+            <option value="ice-order">No Sugar</option>
+            <option value="ice-order">Less Sugar</option>
+            <option value="ice-order">More Sugar</option>
+          </select>
+          Type :
+          <select>
+            <option value="type-order">Hot</option>
+            <option value="type-order">Ice</option>
+          </select>
+          </span>
+          <br/>
+
+          <!-- Teh Tarik -->
+          <span class="menu-row">
+          <input type="checkbox" id="teh-toggle">Teh Tarik ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Small</option>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Ice & Sugar :
+          <select>
+            <option value="ice-order">No Ice</option>
+            <option value="ice-order">Less Ice</option>
+            <option value="ice-order">More Ice</option>
+            <option value="ice-order">No Sugar</option>
+            <option value="ice-order">Less Sugar</option>
+            <option value="ice-order">More Sugar</option>
+          </select>
+          Type :
+          <select>
+            <option value="type-order">Hot</option>
+            <option value="type-order">Ice</option>
+          </select>
+          </span>
+          <br/>
+
+          <!-- Jus Buah -->
+          <span class="menu-row">
+          <input type="checkbox" id="jus-toggle">Jus Buah ➥
+          Jumlah :
+          <input type="number" min="0" max="10" placeholder="1">
+          Size :
+          <select>
+            <option value="size-order">Small</option>
+            <option value="size-order">Regular</option>
+            <option value="size-order">Large</option>
+          </select>
+          Ice & Sugar :
+          <select>
+            <option value="ice-order">No Ice</option>
+            <option value="ice-order">Less Ice</option>
+            <option value="ice-order">More Ice</option>
+            <option value="ice-order">No Sugar</option>
+            <option value="ice-order">Less Sugar</option>
+            <option value="ice-order">More Sugar</option>
+          </select>
+          Type :
+          <select>
+            <option value="type-order">Hot</option>
+            <option value="type-order">Ice</option>
+          </select>
+          </span>
+          <br/><br/>
+
+        <!-- Oder -->
+        <strong>Order :</strong><br>
+        <select>
+          <option>Dianter</option>
+          <option>Diambil</option>
+        </select><br><br>
+
+        <!-- Posisi -->
+        <strong>Posisi :</strong><br>
+        <textarea rows="4" style="width:80%;" placeholder="Contoh: Meja Ghina, lantai 4, bagian personalia"></textarea><br><br>
+
+        <!-- Catatan -->
+        <strong>Catatan :</strong><br>
+        <textarea rows="4" style="width:80%;" placeholder="Tambahan khusus atau alergi?"></textarea><br><br>
+
+        <!-- Submit -->
+        <button type="submit" style="width:80%;">🍜 Pesan Sekarang ☕</button>
+
+        </form>
+
+        </td>
+
+        <td width="40%" valign="top">
+
+        <!-- Review Pesanan -->
+        <strong>Review Pesanan :</strong><br><br>
+        <article id="reviewBox" style="padding:20px; display:none;">
+          <p><strong>Waktu :</strong> <span id="reviewTime">—</span></p>
+          <p><strong>Nama :</strong> <span id="reviewNama">—</span></p>
+          <p><strong>Pesanan :</strong> <span id="reviewPesanan">—</span></p>
+          <p><strong>Alamat :</strong> <span id="reviewAlamat">—</span></p>
+          <p><strong>Catatan :</strong> <span id="reviewCatatan">—</span></p>
+          <br>
+          
+          <label>
+            <input type="checkbox" id="confirmCheck">
+              Saya sudah yakin dengan pesanan ini.
+          </label>
+          <br><br>
+
+          <button id="kirimBtn" style="display:none;">Kirim Pesanan</button>
+        
+        </article>
+        
+        </td>
+
+        </tr>
+        </table>
+
+    </section>
+
+    </main>
+
+    <!-- Footer Content -->
+    <footer style="padding:25px; text-align:center; background:#fff8f0;">
+      <small>Made with ☕ & ❤️ by <a href="https://instagram.com/hyxxc_in" target="_blank"><u>Regina</u></a> © 2026</small>
+    </footer>
+
+    <!-- JavaScript External -->
+    <script src="./js/script.js"></script>
+
+ </body>
+
+ </html>
